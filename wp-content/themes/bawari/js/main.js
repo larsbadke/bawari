@@ -46,3 +46,22 @@ jQuery(document).ready(function () {
 
 });
 
+jQuery(document).ready(function (){
+    var swiper = new Swiper('#stimmen .swiper-container', {
+        loop: true,
+        slidesPerView: 1,
+        autoplay: {
+            delay: 7000,
+        },
+        spaceBetween: 20,
+        pagination: {
+            el: '.swiper-pagination',
+            dynamicBullets: false,
+            clickable: true,
+        },
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+    });
+});

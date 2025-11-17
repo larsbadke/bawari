@@ -16,7 +16,7 @@
                         <h1 class="h2"><?php echo $value; ?></h1>
                     <?php endif; ?>
                 </div>
-                <div class="col-lg-6 mt-4 mt-lg-0 pt-2">
+                <div class="col-lg-6 mt-2 mt-lg-0 pt-2">
                     <?php if ($value = $group['content']): ?>
                         <?php echo $value; ?>
                     <?php endif; ?>

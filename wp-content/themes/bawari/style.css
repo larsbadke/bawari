@@ -628,11 +628,6 @@ header{
 display: block;
 }
 
-#leistungen .leistung:nth-last-child(-n+4) {
-    margin-bottom: 0px;
-}
-
-
 #leistungen .title{
     display: block;
     color: black;
@@ -641,6 +636,26 @@ display: block;
 
 #leistungen .arrow{
     height: 25px
+}
+
+#leistungen .leistung:nth-last-child(-n+1) {
+    margin-bottom: 0px;
+}
+
+@media (min-width: 768px) {
+
+    #leistungen .leistung:nth-last-child(-n+2) {
+        margin-bottom: 0px;
+    }
+
+}
+
+@media (min-width: 992px) {
+
+    #leistungen .leistung:nth-last-child(-n+4) {
+        margin-bottom: 0px;
+    }
+
 }
 
 hr.brand {
@@ -713,4 +728,91 @@ footer a:hover{
         flex-direction: column;
     }
 
+}
+
+
+#stimmen{
+    padding: 0;
+}
+
+#stimmen .slider{
+    background: #b3e6f9;
+    position: relative;
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+#stimmen .swiper-container{
+    height: auto;
+    padding-bottom: 50px;
+    margin-right: 200px;
+    margin-left: 200px;
+}
+
+#stimmen strong, #stimmen p{
+    color: white;
+}
+
+#stimmen .swiper-slide{
+    position: relative;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    font-style: italic;
+    /*width: 100% !important;*/
+    text-align: center;
+}
+
+#stimmen .swiper-pagination-bullet {
+    width: 15px;
+    height: 15px;
+    background: #FFF;
+    opacity: 1;
+}
+
+#stimmen .swiper-pagination-bullet-active {
+    opacity: 1;
+    background: #074d88;
+}
+
+#stimmen .slider:before{
+    width: 46px;
+    height:46px;
+    content: " ";
+    position:absolute;
+    bottom: -12px;
+    left: 108px;
+    background-image: url("/wp-content/themes/bawari/images/quote_icon_2.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#stimmen .slider:after{
+    width: 46px;
+    height:46px;
+    content: " ";
+    position:absolute;
+    top: -0px;
+    right: 119px;
+    background-image: url("/wp-content/themes/bawari/images/quote_icon_1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 1200px) {
+
+    #stimmen .swiper-container {
+        height: auto;
+        padding-bottom: 50px;
+        margin-right: 30px;
+        margin-left: 30px;
+    }
+
+    #stimmen .slider:before {
+        left: 15px;
+    }
+
+    #stimmen .slider:after {
+        right: 15px;
+    }
 }
